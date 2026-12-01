@@ -270,7 +270,7 @@ services:
           memory: 256m
 
   grafana:
-    image: grafana/grafana:13.1.10
+    image: grafana/grafana:13.3.2
     environment:
       GF_SECURITY_ADMIN_USER: admin
       GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?run scripts/init-env.sh}
