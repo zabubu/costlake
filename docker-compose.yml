@@ -254,7 +254,7 @@ services:
   # Loki and Alloy images ship no shell or HTTP client: their health is monitored
   # by Prometheus (up{job="loki"}, up{job="alloy"}) instead of a container healthcheck.
   alloy:
-    image: grafana/alloy:v1.22.0
+    image: grafana/alloy:v1.23.0
     command: ["run", "--server.http.listen-addr=0.0.0.0:12345", "--storage.path=/var/lib/alloy/data", "/etc/alloy/config.alloy"]
     volumes:
       - ./monitoring/alloy/config.alloy:/etc/alloy/config.alloy:ro
